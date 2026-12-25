@@ -8,7 +8,7 @@ Every scam ends with a payment, and how you pay often decides whether you can ev
 ## Wire transfer {#wire-transfer}
 A wire transfer sends money directly from one bank to another. It is fast, often done the same day, and it is built to be final. That is exactly what you want when buying a house, and exactly what a scammer wants too.
 
-Compare it with a card payment, where you can often dispute a charge. With a wire, once the receiving bank has paid out, the money is usually gone. If you realize within hours that you were tricked, call your bank right away and ask for a recall, because a quick call is your only chance. So be suspicious of anyone who insists on a wire, especially for a small business deal, a prize fee, or a "safe account" you are told to move your savings into. Banks never ask you to do that.
+Compare it with a card payment, where you can often dispute a charge. With a wire, once the receiving bank has paid out, the money is usually gone. If you realize within hours that you were tricked, call your bank right away and ask for a recall, because a quick call is your best chance. So be suspicious of anyone who insists on a wire, especially for a small business deal, a prize fee, or a "safe account" you are told to move your savings into. Banks never ask you to do that.
 
 ## Ponzi scheme {#ponzi-scheme}
 A Ponzi scheme is a fake investment that pays its early investors with money from newer ones, and not from real profits. The name comes from Charles Ponzi, who in 1920 promised Boston investors a 50 percent return in 45 days.

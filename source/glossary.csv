@@ -13,3 +13,18 @@ URL,Uniform resource locator: the web address of a page.,,,phishing-links-and-co
 PIN,"Personal identification number: a short secret code that proves it is you, such as a bank card PIN.",,,cloned-voices-and-bank-codes#pin
 SMS,Short message service: ordinary text messages sent between phones.,,,phishing-links-and-codes#sms
 Pig-butchering scams,"Long cons in which a scammer builds a fake friendship or romance, then pushes the victim into a fraudulent investment.",,92,payment-traps-and-long-cons#pig-butchering-scam
+Domain,"The owned name in a web or email address, such as example.com.",,32,fake-screens-and-callers#domain
+Caller ID,The name or number your phone displays for an incoming call.,,132,fake-screens-and-callers#caller-id
+Remote access,"Control of your computer or phone by someone somewhere else, over the internet.",,67,fake-screens-and-callers#remote-access
+Malware,"Harmful software that spies, steals or damages once it runs on a device.",,67,fake-screens-and-callers#malware
+Antivirus,Security software that looks for harmful programs and removes or blocks them.,,67,fake-screens-and-callers#antivirus
+CAPTCHA,A short website test meant to tell people apart from automated programs.,,215,fake-screens-and-callers#captcha
+Safe word,"A secret phrase agreed in advance, used to check that a caller is who they say.",,57,checking-who-is-really-there#safe-word
+One-time code,A short code sent to you that works once to approve a login or payment.,,72,checking-who-is-really-there#one-time-code
+Deepfake,"Fake video, audio or pictures made with AI to look like a real person.",,209,checking-who-is-really-there#deepfake
+Safe account,A made-up account that scammers say will protect your money; it is really theirs.,,221,newer-money-traps#safe-account
+Crypto,"Short for cryptocurrency: digital money sent between online wallets, without a bank in the middle.",,227,newer-money-traps#crypto
+Crypto kiosk,"A machine, often called a Bitcoin ATM, that turns cash into cryptocurrency.",,227,newer-money-traps#crypto-kiosk
+Task scam,"Fake online work that shows growing earnings, then asks you to pay money in.",,233,newer-money-traps#task-scam
+Sextortion,Blackmail that threatens to share sexual images unless the victim pays or sends more.,,239,newer-money-traps#sextortion
+Recovery scam,"A second scam that promises to get back money already lost, usually for a fee.",,245,newer-money-traps#recovery-scam

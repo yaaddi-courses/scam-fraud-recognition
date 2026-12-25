@@ -4,7 +4,7 @@
   "description": "Spot phishing, fake calls, AI voice cloning, and financial scams before they cost you money — the red flags that actually work, memorized for life.",
   "image": "cover.png",
   "file": "scam-fraud-recognition.zip",
-  "version": "1.1.4",
+  "version": "1.2.0",
   "tags": [
     "scam-awareness",
     "fraud-prevention",
@@ -42,6 +42,11 @@
       "version": "1.1.4",
       "date": "2026-11-12",
       "notes": "Reviewed with Haiku: main cards now teach what their previews name, clearer prompts, a false claim and an ambiguous option fixed."
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-12-25",
+      "notes": "Fixed advice that marked risky situations as safe, and added packs on recovery scams and other newer scams."
     }
   ],
   "toc": [
@@ -55,20 +60,20 @@
     "Malicious Links",
     "Smishing: Scam Texts",
     "QR Code Scams",
-    "AI Voice Cloning",
+    "AI Voice and Video Fakes",
     "The Family Safe Word",
     "Caller ID Spoofing",
     "Tech Support Scams",
     "Bank Impersonation",
     "Wire and App Transfer Fraud",
-    "Gift Card Payment Demands",
+    "Gift Card and Crypto Demands",
     "Investment and Crypto Ponzi Schemes",
     "Pig-Butchering Scams",
     "Romance Scams",
     "Job Offer Scams",
     "Fake Charity Scams",
     "Government Impersonation",
-    "Social Media Impersonation",
+    "Social Media Scams",
     "After You've Been Scammed",
     "Reporting a Scam",
     "Recap: Key Terms"

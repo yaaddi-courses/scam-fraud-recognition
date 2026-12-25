@@ -15,7 +15,7 @@ Here is how it works. Voice cloning means using AI to recreate someone's voice f
 
 A typical scam is a call that sounds like a grandchild or a boss: "I have been in an accident and I need money now. Please don't tell anyone." The voice may even sound upset. Notice what surrounds the voice: urgency, secrecy and a request for fast payment. Those are the real giveaways, and they are the same in every version of this scam.
 
-What can you do? Hang up and call the person back on the number you already have. Ask a question only they could answer. Agree on a family safe word ahead of time and use it whenever money is requested. And think about how much of your voice you post in public.
+What can you do? Hang up and call the person back on the number you already have. Ask a question only they could answer. Agree on a secret family phrase ahead of time and ask for it whenever money is requested. And think about how much of your voice you post in public.
 
 ## PIN {#pin}
 A PIN, a personal identification number, is a short secret code that shows you own a bank card or account. Because it is short, it is easy to remember, and just as easy to lose if you hand it over.
@@ -31,7 +31,7 @@ Let's walk through a call together. It is 11 p.m., the number is unknown, and th
 4. You dial his real number from your contacts. He answers, safe at home.
 5. You report the number and tell your family about the scam.
 
-If you cannot reach him, ask for the family safe word on a second call, or contact his parents.
+If you cannot reach him, contact his parents or another relative before you send anything. The secret family phrase helps, but it is not a guarantee.
 
 Compare the costs. The check takes two minutes. Sending the money cannot be undone.
 
@@ -40,6 +40,6 @@ A common slip is thinking, "I know his voice too well to be fooled." Cloned voic
 
 ## Key points {#key-points}
 - AI can copy a voice from a few seconds of audio, so a familiar voice no longer proves identity.
-- Hang up and call back on a number you already have, and agree on a family safe word.
+- Hang up and call back on a number you already have, and agree on a secret family phrase.
 - Urgency, secrecy and a payment request are the signs of this scam.
 - Never share your PIN with anyone who calls, texts or emails you.

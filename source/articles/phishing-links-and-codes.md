@@ -16,7 +16,7 @@ A URL is a web address, such as `https://www.example.com/login`. Learning to rea
 Here is the trick: read the address from the end of the host name backward. In `https://paypal.com.account-verify.example/signin`, the real owner is the last two parts before the first slash, which is `account-verify.example`. The words "paypal.com" at the start are only a prefix the scammer chose. Watch for look-alike spellings too, such as `paypa1.com`, where the digit 1 stands in for the letter l.
 
 ## Spoofing {#spoofing}
-Spoofing means faking who a message or call comes from, so that the sender name or number looks trustworthy while the real source is someone else. An email can show your bank's name in the sender field even though the actual address has nothing to do with it. Anyone can type a name into that field.
+Spoofing means faking who a message or call comes from, so that the sender name or number looks trustworthy while the real source is someone else. An email can show your bank's name in the sender field even though the actual address has nothing to do with it. Anyone can type a name into that field. Even the address after it can be forged, so a familiar address is not proof either.
 
 That is why a familiar name or logo proves nothing. Check the full address, not only the display name, and treat any request for money or passwords as suspicious, no matter who it seems to come from.
 

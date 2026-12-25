@@ -7,128 +7,128 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 6,2,true_false,preview,7,Urgent pressure to act now is a red flag.,,true,,,"Legitimate organizations rarely demand instant action — scammers do, so you can't think."
 7,2,multiple_choice,main,,What's the #1 scam red flag?,Pressure|A call|An email,0,,,Manufactured urgency — 'act now or lose everything' — is scamming's most reliable tell.
 8,2,multiple_choice,exercise,7,"""Reply within 15 minutes or we cancel.""",Scam|Legit,0,,,"A hard countdown with a big threat is manufactured urgency, the classic pressure tactic."
-9,2,multiple_choice,exercise,7,"""No rush — reply whenever works.""",Legit|Scam,0,,,"No pressure to act instantly is what a real, patient request actually sounds like."
+9,2,multiple_choice,exercise,7,"""No urgency. Send money when ready.""",Still verify|Trust it,0,,,"Pressure is the top red flag, but no pressure proves nothing. Some scams are slow and patient."
 10,2,multiple_choice,exercise,7,Why is a fake deadline a red flag?,No time|They're rude|Bad timing,0,,,A tight deadline blocks the pause where you'd normally verify or ask someone else.
 11,3,true_false,preview,12,A fake caller can still claim to be police.,,true,,,Anyone can claim any title over the phone — a badge or logo proves nothing.
 12,3,multiple_choice,main,,Why do fake officials work as a tactic?,Trust authority|Loud voice|Fast talkers,0,,,"A fake caller can claim to be police; we're trained to comply with authority figures, so impersonating one lowers our guard fast."
 13,3,multiple_choice,exercise,12,"Authority: ""This is Officer Reyes. Pay your fine now.""",Scam|Legit,0,,,Real police never collect fines by phone — a title alone proves nothing about a caller.
 14,3,multiple_choice,exercise,12,"Authority: ""IT support here, we saw a breach."" Unprompted.",Scam|Legit,0,,,"An unsolicited call claiming authority, with no way to verify it, is the impersonation pattern."
-15,3,multiple_choice,exercise,12,Why does a fake title lower your guard?,Obey authority|It's flattering|It's funny,0,,,"Compliance with authority is a deep, automatic reflex — that's exactly what gets borrowed here."
+15,3,multiple_choice,exercise,12,Why does a fake title lower your guard?,Trained obedience|Verified title|Familiar voice,0,,,"Compliance with authority is a deep, automatic reflex — that's exactly what gets borrowed here."
 16,4,true_false,preview,17,Winning a contest you never entered is a red flag.,,true,,,You can't win something you never entered — that's the tell of a prize scam.
 17,4,multiple_choice,main,,"A message promises huge, guaranteed returns.",A scam|Safe bet|Free money,0,,,"Winning a contest you never entered is a red flag, and so is a guaranteed huge return — no legitimate investment promises risk-free gains."
 18,4,multiple_choice,exercise,17,"""Triple your money in a week, guaranteed.""",Scam|Legit,0,,,"A guaranteed, fast, huge return is a mathematically impossible promise — that's always the bait."
-19,4,multiple_choice,exercise,17,"""Historically, this fund returns 6-8% yearly.""",Legit|Scam,0,,,"A modest, historical, non-guaranteed figure is how real investment returns are actually described."
-20,4,multiple_choice,exercise,17,Why does a huge free prize work as bait?,Excitement wins|It's illegal|It's boring,0,,,Excitement about winning distracts from the obvious question: why would a stranger give this away?
+19,4,multiple_choice,exercise,17,"""This fund returns a steady 7% yearly.""",Check registration|Trust it,0,,,"A modest figure proves nothing, because returns can be invented. Check the firm with your financial regulator."
+20,4,multiple_choice,exercise,17,Why does a huge free prize work as bait?,Excitement wins|Feels earned|Seems official,0,,,Excitement about winning distracts from the obvious question: why would a stranger give this away?
 21,5,true_false,preview,22,Scammers want you to tell no one.,,true,,,A second opinion from a friend or bank often breaks the spell — scammers know this.
 22,5,multiple_choice,main,,Why do scammers say 'tell no one'?,Blocks doubt|It's polite|Saves time,0,,,"Anyone you tell might spot the scam — isolating you protects the con, not you."
 23,5,multiple_choice,exercise,22,"""Don't discuss this call with family.""",Scam|Legit,0,,,A demand for secrecy exists to stop you from getting a reality check from someone else.
-24,5,multiple_choice,exercise,22,"""Feel free to ask your bank first.""",Legit|Scam,0,,,A request that welcomes a second opinion has nothing to hide — real offers survive scrutiny.
+24,5,multiple_choice,exercise,22,"""Feel free to ask your bank first.""",Still ask|Just pay,0,,,"Do ask, on a number you find yourself. The words alone prove nothing, since a scammer can say them too."
 25,5,multiple_choice,exercise,22,"Why does secrecy protect a scammer, not you?",Blocks doubt|Saves paperwork|It's faster,0,,,Isolation removes the one thing most likely to expose the con: someone else's fresh eyes.
 26,6,true_false,preview,27,A generic 'Dear Customer' greeting can signal phishing.,,true,,,A company that has your name usually uses it — a generic greeting is a tell.
 27,6,multiple_choice,main,,Which best signals a phishing email?,Generic greeting|Correct name|Short message,0,,,Real senders who know you rarely open with 'Dear Customer' or 'Dear Sir/Madam.'
 28,6,multiple_choice,exercise,27,"""Dear Valued Customer, urgent action needed.""",Scam|Legit,0,,,"Generic greeting plus urgency stacked together is a strong phishing combination, not a coincidence."
-29,6,multiple_choice,exercise,27,"Phishing? ""Hi Sarah, your March invoice is attached.""",Legit|Scam,0,,,"A real name and an expected, specific, mundane detail is how genuine business email reads."
-30,6,multiple_choice,exercise,27,Why does a generic greeting suggest phishing?,Not personal|More formal|Saves ink,0,,,"A generic greeting means the message was blasted to many people, not written for you."
+29,6,multiple_choice,exercise,27,"Phishing? ""Hi Sarah, our bank details changed.""",Verify first|Pay it,0,,,"Using your real name proves nothing, since phishing uses leaked data. Call the company on a number you already have."
+30,6,multiple_choice,exercise,27,Why does a generic greeting suggest phishing?,Mass mailing|Hacked inbox|Old software,0,,,"A generic greeting means the message was blasted to many people, not written for you."
 31,7,true_false,preview,32,The name shown on an email can be faked.,,true,,,A display name is just text — it can say 'Amazon' while the real address is anything.
-32,7,multiple_choice,main,,What actually reveals a fake sender?,Real address|Display name|Subject line,0,,,"Always check the full email address behind the display name, not just the name shown."
+32,7,multiple_choice,main,,What actually reveals a fake sender?,Real address|Display name|Subject line,0,,,"Check the full address behind the display name. A strange domain exposes a fake, but a familiar one is still not proof."
 33,7,multiple_choice,exercise,32,"""Amazon"" <support@amaz0n-secure.ru>",Scam|Legit,0,,,"The display name says Amazon, but the real domain is a lookalike — a classic sender-identity trick."
-34,7,multiple_choice,exercise,32,"""Amazon"" <auto-confirm@amazon.com>",Legit|Scam,0,,,The real address actually matches the company's own domain — the sign to look for.
-35,7,multiple_choice,exercise,32,"Why check the real address, not the name?",Easily faked|Company policy|Looks neater,0,,,Anyone can type any display name — only the domain after the @ is hard to fake.
+34,7,multiple_choice,exercise,32,Correct-looking sender address asks for your password.,Scam|Legit,0,,,Even a correct-looking address can be forged. A password request by email is the real warning sign.
+35,7,multiple_choice,exercise,32,"Why check the real address, not the name?",Easily faked|Never shown|Often misspelled,0,,,"Anyone can type any display name. The address shows more, but even an address can be forged."
 36,8,true_false,preview,37,Hovering over a link shows its real destination.,,true,,,"Hovering (on a phone, long-press) without clicking reveals the actual URL — often very different from the text shown."
-37,8,multiple_choice,main,,"Before clicking a link, you should:",Hover first|Click quickly|Forward it,0,,,"Hovering shows the real destination URL, letting you catch a mismatch before you click."
+37,8,multiple_choice,main,,"Before clicking a link, you should:",Hover first|Check padlock|Read logo,0,,,"Hovering shows the real destination URL, letting you catch a mismatch before you click."
 38,8,multiple_choice,exercise,37,"Says 'Your Bank', hover reveals a random site.",Scam|Legit,0,,,A mismatch between the link's text and its real destination is exactly what hovering catches.
-39,8,multiple_choice,exercise,37,Link text and hover both show your bank's domain.,Legit|Scam,0,,,A link whose visible text and real destination match is behaving exactly as it should.
-40,8,multiple_choice,exercise,37,Why does hovering catch a fake link?,Reveals URL|Bigger text|Faster loading,0,,,"Hovering shows where a link truly goes, exposing any gap between claim and destination."
+39,8,multiple_choice,exercise,37,Hover shows your bank's exact address. So?,Stay careful|Surely genuine,0,,,"The link goes to that site, but the message can still lie. Opening your bank's app yourself is safest."
+40,8,multiple_choice,exercise,37,Why does hovering catch a fake link?,Reveals URL|Scans files|Blocks page,0,,,"Hovering shows where a link truly goes, exposing any gap between claim and destination."
 41,9,true_false,preview,42,A 'failed delivery' text with a link can be fake.,,true,,,Fake delivery texts with links are one of the most common scam-text patterns.
 42,9,multiple_choice,main,,What is a scam text called?,Smishing|Spoofing|Snooping,0,,,"A 'failed delivery' text with a link can be fake: SMS + phishing = smishing, the same tricks as email phishing sent by text."
 43,9,multiple_choice,exercise,42,"""Package held — pay $2 fee via link.""",Scam|Legit,0,,,"A tiny 'fee' via an unexpected link is a classic smishing hook — small ask, real damage."
-44,9,multiple_choice,exercise,42,"Tracking text with your actual order number, no link.",Legit|Scam,0,,,"A real tracking update naming your actual order, with no link demanding payment, is genuine."
+44,9,multiple_choice,exercise,42,A tracking text has your real order number.,Check app|Trust it,0,,,"Order details can leak, so they prove nothing. Check in the shop's own app or website."
 45,9,multiple_choice,exercise,42,Why do scammers ask for a tiny 'delivery fee'?,Feels harmless|Couriers require|A rebate,0,,,A small amount feels too trivial to question — that's exactly why it's used as bait.
 46,10,true_false,preview,47,A QR code can lead to a fake website.,,true,,,"A QR code just encodes a link — it can point anywhere, including a scam page."
-47,10,multiple_choice,main,,A QR-code scam is nicknamed:,Quishing|Scanning|Blinking,0,,,"A QR code can lead to a fake website: quishing is QR-code phishing, and scanning bypasses the careful reading a typed link gets."
+47,10,multiple_choice,main,,A QR-code scam is nicknamed:,Quishing|Smishing|Spoofing,0,,,"A QR code can lead to a fake website: quishing is QR-code phishing, and scanning bypasses the careful reading a typed link gets."
 48,10,multiple_choice,exercise,47,A parking QR code has a sticker over it.,Scam|Legit,0,,,A sticker placed over the original code is a common way to swap in a fake link.
-49,10,multiple_choice,exercise,47,A QR code printed directly on an official menu.,Legit|Scam,0,,,"A code that's part of the original printed material, not a sticker, is the normal case."
-50,10,multiple_choice,exercise,47,Why is a sticker QR code suspicious?,Hides code|Looks modern|It's eco-friendly,0,,,"A sticker can cover a legitimate code entirely, redirecting every scan to a scam page."
+49,10,multiple_choice,exercise,47,A QR code is printed on an official menu.,Read link|Surely safe,0,,,"A printed code is lower risk than a sticker, but still read the address before you open it."
+50,10,multiple_choice,exercise,47,Why is a sticker QR code suspicious?,Hides code|Expired code|Cheap printing,0,,,"A sticker can cover a legitimate code entirely, redirecting every scan to a scam page."
 51,11,true_false,preview,52,AI can clone a voice from seconds of audio.,,true,,,A short public clip — even a voicemail greeting — is enough to clone a voice today.
-52,11,multiple_choice,main,,AI voice cloning is mainly used to fake:,Emergencies|Weather reports|Song lyrics,0,,,"AI can clone a voice from seconds of audio; scammers clone a relative's voice, then call claiming a fake emergency needing cash."
+52,11,multiple_choice,main,,AI voice cloning is mainly used to fake:,Emergencies|Sales calls|Bank menus,0,,,"AI can clone a voice from seconds of audio; scammers clone a relative's voice, then call claiming a fake emergency needing cash."
 53,11,multiple_choice,exercise,52,"Your ""daughter's"" voice, crying, needs bail money now.",Scam|Legit,0,,,"An emotional, urgent, cash-now call is the classic voice-clone pattern — verify independently."
-54,11,multiple_choice,exercise,52,A relative video-calls you live to explain a problem.,Legit|Scam,0,,,A live video call is far harder to fake convincingly than a short cloned audio clip.
+54,11,multiple_choice,exercise,52,"A ""relative"" video-calls, urgently needing money.",Call back|Send it,0,,,AI can fake live video too. Hang up and call the number you already have saved.
 55,11,multiple_choice,exercise,52,Why does a cloned voice sound convincing?,Real clips|Fake audio|Phone distortion,0,,,The AI model is trained directly on real recordings of that person's actual voice.
 56,12,true_false,preview,57,A pre-agreed safe word can defeat a voice-clone scam.,,true,,,"An AI clone has no way to know a private, pre-agreed phrase your family chose."
 57,12,multiple_choice,main,,What can't an AI voice clone fake?,Safe word|Their tone|An accent,0,,,A pre-agreed safe word can defeat a voice-clone scam — a secret only your real family knows can't be reproduced by cloning a public voice.
 58,12,multiple_choice,exercise,57,Urgent caller can't answer your family's safe word.,Scam|Legit,0,,,"Failing the one check an impostor can't pass is a definitive, not just suspicious, sign."
-59,12,multiple_choice,exercise,57,Caller answers the agreed safe word correctly.,Legit|Scam,0,,,Knowing a private phrase only real family would know is strong evidence it's genuine.
-60,12,multiple_choice,exercise,57,Why must the safe word stay off social media?,Scammers learn|Looks silly|It's copyrighted,0,,,"Anything posted publicly can be scraped and used, defeating the whole point of a secret."
+59,12,multiple_choice,exercise,57,Caller answers the agreed safe word correctly.,Call back|Send money,0,,,"A right answer helps, but it is no guarantee. Before paying, call back on a number you know."
+60,12,multiple_choice,exercise,57,Why must the safe word stay off social media?,Scammers learn|Family forgets|It expires,0,,,"Anything posted publicly can be scraped and used, defeating the whole point of a secret."
 61,13,true_false,preview,62,Caller ID can be faked to show any number.,,true,,,"Spoofing tools let scammers display any number, even your own bank's real one."
 62,13,multiple_choice,main,,A call shows your bank's real number.,Maybe fake|Your bank|Always safe,0,,,"Caller ID spoofing can display a real, trusted number while the caller is a scammer."
 63,13,multiple_choice,exercise,62,"Bank's real number calls, asks for your full PIN.",Scam|Legit,0,,,"The number can be spoofed; a PIN request is the real tell, regardless of caller ID."
 64,13,multiple_choice,exercise,62,You call the bank's printed number yourself to ask.,Legit|Scam,0,,,Dialing a number you looked up yourself sidesteps spoofing entirely — that's the safe pattern.
-65,13,multiple_choice,exercise,62,Why can't caller ID alone prove who's calling?,Easily faked|Phones lag|Carriers rotate,0,,,"Spoofing tools let any caller display any number, so it verifies nothing on its own."
+65,13,multiple_choice,exercise,62,Why can't caller ID alone prove who's calling?,Easily faked|Often hidden|Updates slowly,0,,,"Spoofing tools let any caller display any number, so it verifies nothing on its own."
 66,14,true_false,preview,67,"A pop-up saying 'call now, virus detected' can be fake.",,true,,,Real operating systems don't demand you call a number from a browser pop-up.
 67,14,multiple_choice,main,,A scary virus pop-up usually wants you to:,Call number|Restart device|Update browser,0,,,"The pop-up's real goal is getting you to call, then grant remote access to your device."
 68,14,multiple_choice,exercise,67,"Pop-up: ""Virus found! Call this number now.""",Scam|Legit,0,,,"A browser pop-up demanding a phone call is a scripted scam, not a real system alert."
-69,14,multiple_choice,exercise,67,"Antivirus app shows a result, no call needed.",Legit|Scam,0,,,Real security software reports findings inside itself — it never insists you phone a number.
-70,14,multiple_choice,exercise,67,Why do tech-support scammers want remote access?,Steal data|Fix Wi-Fi|Update drivers,0,,,"Remote access lets them dig through files, install malware, or move money directly."
+69,14,multiple_choice,exercise,67,Your own antivirus shows a scan result.,Legit|Scam,0,,,Real security software reports findings inside itself — it never insists you phone a number.
+70,14,multiple_choice,exercise,67,Why do tech-support scammers want remote access?,Steal data|Test speed|Install updates,0,,,"Remote access lets them dig through files, install malware, or move money directly."
 71,15,true_false,preview,72,Your bank will never ask for your password.,,true,,,"Real banks never need your password, PIN, or full card number spoken over a call."
 72,15,multiple_choice,main,,Which would your bank never ask by phone?,Your PIN|Your city|Your branch,0,,,"A PIN, password, or one-time code should never be requested — banks already have your account."
 73,15,multiple_choice,exercise,72,"""Read us the code we just texted you.""",Scam|Legit,0,,,A real bank already has that code — asking you to read it back is always a scam.
-74,15,multiple_choice,exercise,72,"Bank phone: ""We're confirming your mailing address on file.""",Legit|Scam,0,,,"Confirming non-sensitive, already-known info is a normal verification step, unlike asking for a one-time code."
-75,15,multiple_choice,exercise,72,Why would a scammer want your one-time code?,Unlocks account|A survey|By law,0,,,That code is the last lock on your account — getting it lets them straight in.
+74,15,multiple_choice,exercise,72,A caller from your bank asks your address.,Call back|Share it,0,,,"Hang up and call your bank on the card's number. Only then share anything, even ordinary details."
+75,15,multiple_choice,exercise,72,Why would a scammer want your one-time code?,Unlocks account|Blocks fraud|Updates records,0,,,That code is the last lock on your account — getting it lets them straight in.
 76,16,true_false,preview,77,Money sent by wire transfer is hard to get back.,,true,,,Wires and instant-pay apps move money fast and are very hard to reverse — scammers love that.
 77,16,multiple_choice,main,,Why do scammers prefer instant payment apps?,Can't reverse|Lower fees|Slower delivery,0,,,"Money sent by wire transfer is hard to get back: once sent, instant transfers are nearly impossible to claw back, unlike a credit card charge."
 78,16,multiple_choice,exercise,77,"A ""landlord"" insists on a wire, no other option.",Scam|Legit,0,,,Refusing every reversible payment method and insisting on a wire is a strong warning sign.
-79,16,multiple_choice,exercise,77,Seller accepts a card or escrow service.,Legit|Scam,0,,,Offering a reversible or protected payment option is how legitimate transactions are usually handled.
+79,16,multiple_choice,exercise,77,Seller insists on their own payment website.,Warning sign|Safe choice,0,,,"Fake payment sites exist. A credit card you control lets you dispute, unlike a wire transfer."
 80,16,multiple_choice,exercise,77,Why is a wire riskier than a card charge?,Hard reverse|It's slower|Costs more,0,,,A card charge can be disputed; a completed wire is essentially gone the moment it's sent.
 81,17,true_false,preview,82,No real agency accepts payment in gift cards.,,true,,,"Taxes, bail, bills, and fines are never legitimately paid with retail gift cards."
-82,17,multiple_choice,main,,A caller demands payment in gift cards.,A scam|A discount|Normal billing,0,,,Gift cards are untraceable and irreversible — exactly why scammers demand them specifically.
+82,17,multiple_choice,main,,A caller demands payment in gift cards.,A scam|A discount|Normal billing,0,,,"Gift card money is very hard to trace or reverse, which is why scammers demand it."
 83,17,multiple_choice,exercise,82,"""Pay your electric bill in gift cards today.""",Scam|Legit,0,,,No utility company has ever legitimately accepted retail gift cards as a bill payment.
-84,17,multiple_choice,exercise,82,"Utility bill payable by card, bank transfer, or check.",Legit|Scam,0,,,"Standard, traceable payment options are what a real utility company actually offers."
-85,17,multiple_choice,exercise,82,Why do scammers specifically want gift card codes?,Untraceable cash|Collect coupons|It's tax-free,0,,,A gift card code is like handing over cash with zero way to trace or reverse it.
+84,17,multiple_choice,exercise,82,"Bill says pay by card, transfer, or check.",Verify bill|Pay now,0,,,Fake bills list normal payment choices too. Check the account and amount with your utility on a number you know.
+85,17,multiple_choice,exercise,82,Why do scammers specifically want gift card codes?,Untraceable cash|Earn rewards|Avoid taxes,0,,,"A card code works like cash. If you shared one, contact the card company at once and ask for a refund."
 86,18,true_false,preview,87,A Ponzi scheme pays old investors with new money.,,true,,,There's no real investment — early payouts are just funded by the next people who join.
 87,18,multiple_choice,main,,A Ponzi scheme's early payouts come from:,New investors|Real profit|Company savings,0,,,"Early 'returns' are simply later victims' deposits, creating a convincing illusion of success."
 88,18,multiple_choice,exercise,87,"Payouts: ""Every member who joined got paid so far.""",Scam|Legit,0,,,Early payouts funded entirely by new joiners is the exact structure of a Ponzi scheme.
-89,18,multiple_choice,exercise,87,"Fund returns are verified by an independent, registered auditor.",Legit|Scam,0,,,"A real, registered auditor checking the numbers is a genuine safeguard — unlike a promise of guaranteed returns."
+89,18,multiple_choice,exercise,87,Ponzi check: auditor looks fine. Invest now?,"Check more|Yes, safe",0,,,"One check is not enough. Ask where profit comes from, because a Ponzi scheme pays with new money."
 90,18,multiple_choice,exercise,87,Why does a Ponzi scheme eventually collapse?,Runs dry|Regulators intervene|Founder retires,0,,,"Once new deposits can't outpace payouts owed, the whole structure runs out of money."
 91,19,true_false,preview,92,Pig-butchering scams build trust slowly before asking for money.,,true,,,Named for 'fattening up' the victim — weeks of friendly chat come before any money talk.
-92,19,multiple_choice,main,,A pig-butchering scam usually pushes toward:,Crypto app|Free gift|Phone upgrade,0,,,"Pig-butchering scams build trust slowly before asking for money; after that trust, the scammer steers the victim into a fake crypto platform."
+92,19,multiple_choice,main,,A pig-butchering scam usually pushes toward:,Crypto app|Savings bond|Charity drive,0,,,"Pig-butchering scams build trust slowly before asking for money; after that trust, the scammer steers the victim into a fake crypto platform."
 93,19,multiple_choice,exercise,92,"Online friend, after weeks, shares a ""sure thing"" app.",Scam|Legit,0,,,Weeks of relationship-building followed by an investment pitch is the pig-butchering shape exactly.
-94,19,multiple_choice,exercise,92,A long-time friend recommends their own licensed broker.,Legit|Scam,0,,,"A real, established relationship pointing to a verifiable, licensed platform is a different pattern."
+94,19,multiple_choice,exercise,92,An old friend pushes a new investment.,Check independently|Join now,0,,,"Friends can be fooled or hacked too. Check the platform with a regulator, just as with pig-butchering."
 95,19,multiple_choice,exercise,92,Why does the scam wait weeks before mentioning money?,Builds trust|Scammers shy|Takes time,0,,,Trust built slowly makes the eventual ask feel safe instead of suspicious.
 96,20,true_false,preview,97,An online love who avoids video calls is suspicious.,,true,,,Avoiding video calls or in-person meetings is one of romance scamming's clearest signs.
 97,20,multiple_choice,main,,Romance scammers typically avoid:,Video calls|Compliments|Daily texting,0,,,An online love who avoids video calls is suspicious — they avoid video and meeting up because it would expose the fake identity immediately.
 98,20,multiple_choice,exercise,97,Always has an excuse to skip video calls.,Scam|Legit,0,,,A repeated pattern of excuses to avoid being seen live is a strong romance-scam signal.
-99,20,multiple_choice,exercise,97,Happily video calls and eventually meets in person.,Legit|Scam,0,,,Willingness to be seen and meet is exactly what a fake identity couldn't risk doing.
-100,20,multiple_choice,exercise,97,Why do romance scammers avoid video calls?,Identity exposed|Bad Wi-Fi|Shy personality,0,,,A live video call would instantly reveal the person isn't who their photos claim.
+99,20,multiple_choice,exercise,97,Happily video calls and eventually meets in person.,Stay careful|Surely genuine,0,,,"Calls and visits help, but video can be faked and scammers can be patient. Never send money on trust alone."
+100,20,multiple_choice,exercise,97,Why do romance scammers avoid video calls?,Identity exposed|Bad Wi-Fi|Shy personality,0,,,"A live video call often exposes a fake photo. AI can fake video too, so never pay a stranger."
 101,21,true_false,preview,102,High pay for vague duties can be fake.,,true,,,Real jobs describe real duties — vague tasks with huge pay is a classic scam pattern.
-102,21,multiple_choice,main,,A fake job scam asks you to pay for:,Training upfront|Free swag|Nothing,0,,,"High pay for vague duties is a classic scam sign, and legitimate employers don't charge new hires for equipment, training, or 'processing fees.'"
+102,21,multiple_choice,main,,A fake job scam asks you to pay for:,Training upfront|Health insurance|Union dues,0,,,"High pay for vague duties is a classic scam sign, and legitimate employers don't charge new hires for equipment, training, or 'processing fees.'"
 103,21,multiple_choice,exercise,102,"""$500/day, no experience, pay $99 for a kit.""",Scam|Legit,0,,,A huge unearned wage plus a required upfront payment is the classic fake-job combination.
-104,21,multiple_choice,exercise,102,Job posts a clear salary range and required skills.,Legit|Scam,0,,,Specific duties and a realistic salary range describe how genuine job listings actually read.
+104,21,multiple_choice,exercise,102,Job posts a clear salary range and required skills.,Still check|Surely real,0,,,Fake listings can copy real ones. Check the job on the employer's own website.
 105,21,multiple_choice,exercise,102,Why does a fake job ask for payment first?,Scam itself|Training costly|A deposit,0,,,There's no real job — the upfront payment itself is the entire point of the listing.
 106,22,true_false,preview,107,Fake charities often appear right after a real disaster.,,true,,,Scammers move fast to launch fake fundraisers while a real crisis is still in the news.
 107,22,multiple_choice,main,,"Before donating, you should always:",Verify charity|Donate quickly|Skip receipt,0,,,"Fake charities often appear right after a real disaster, so verify first: a quick search confirms a charity is registered before any money changes hands."
 108,22,multiple_choice,exercise,107,"New charity, hours after a disaster, cash-only.",Scam|Legit,0,,,"Brand-new, cash-only, and rushed — every part of this fits a fast-launched fake fundraiser."
 109,22,multiple_choice,exercise,107,"Established charity, registered, accepts card with a receipt.",Legit|Scam,0,,,"A registered, traceable, receipt-issuing charity is exactly how a legitimate one operates."
-110,22,multiple_choice,exercise,107,Why do scammers target fresh disaster news?,Urgency|Sells ads|Unpopular charities,0,,,Urgency to help overrides the usual caution people would apply to a new organization.
+110,22,multiple_choice,exercise,107,Why do scammers target fresh disaster news?,Urgency|Slow banks|Weak laws,0,,,Urgency to help overrides the usual caution people would apply to a new organization.
 111,23,true_false,preview,112,Real tax agencies don't threaten arrest by phone.,,true,,,Government agencies contact you by mail first — phone threats of instant arrest are a scam.
 112,23,multiple_choice,main,,A caller threatens arrest unless you pay now.,A scam|Normal process|Final notice,0,,,"Real agencies use formal mail and courts, not phone threats demanding instant payment."
 113,23,multiple_choice,exercise,112,"""Pay now by gift card or police arrive today.""",Scam|Legit,0,,,Instant arrest threats paired with a gift-card demand is a textbook impersonation scam.
-114,23,multiple_choice,exercise,112,Official letter by mail explaining a tax review.,Legit|Scam,0,,,"A formal mailed notice, not a threatening phone call, is how real agencies actually proceed."
+114,23,multiple_choice,exercise,112,Official letter by mail explaining a tax review.,Verify it|Trust it,0,,,Letters can be faked too. Contact the agency using details from its official website.
 115,23,multiple_choice,exercise,112,Why do phone scammers threaten instant arrest?,Stops verification|Standard wording|Courts require,0,,,Terror of immediate arrest is designed to make you pay before you'd think to check.
 116,24,true_false,preview,117,A hacked account can message your friends asking for money.,,true,,,"Once an account is hacked, scammers message the real friend list, borrowing trust already built."
 117,24,multiple_choice,main,,A friend's account suddenly asks for gift cards.,Verify elsewhere|Send fast|Reply fast,0,,,A hacked account can message your friends asking for money — contact your friend through a different channel; the account itself may be compromised.
 118,24,multiple_choice,exercise,117,"Old friend, suddenly: ""Can you send gift cards?""",Scam|Legit,0,,,"An out-of-character, sudden money request is the classic sign the account itself is compromised."
-119,24,multiple_choice,exercise,117,Friend calls you directly to ask a normal favor.,Legit|Scam,0,,,"A direct call, in character, for something ordinary is how a real friend actually reaches out."
+119,24,multiple_choice,exercise,117,A friend asks a small favor face to face.,Legit|Scam,0,,,"You can see it is your friend, and nothing risky is being asked."
 120,24,multiple_choice,exercise,117,Why message old friends instead of strangers?,Trust exists|More money|More polite,0,,,Borrowing an existing trusted relationship skips the hard work of building trust from scratch.
 121,25,true_false,preview,122,Acting fast after a scam can limit the damage.,,true,,,Quickly contacting your bank and changing passwords can stop further loss.
 122,25,multiple_choice,main,,First move right after realizing you've been scammed?,Contact bank|Just wait|Delete evidence,0,,,"Acting fast limits damage: your bank can often freeze transfers or cards fast, and changing passwords stops further loss."
-123,25,multiple_choice,exercise,122,You sent money an hour ago. Wait until tomorrow?,Act now|It's fine,0,,,Every hour matters — a fast call to your bank has the best chance of stopping a transfer.
-124,25,multiple_choice,exercise,122,You call your bank immediately and freeze the card.,Good move|Bad move,0,,,Immediately freezing the card is exactly the fast response that limits further damage.
-125,25,multiple_choice,exercise,122,Why does speed matter most right after a scam?,Hard reverse|Daily charges|Scammers bored,0,,,A window exists before money fully clears — acting fast is often the only chance to stop it.
+123,25,multiple_choice,exercise,122,You just sent money. Best next step?,Call bank|Message scammer|Await statement,0,,,Every hour matters — a fast call to your bank has the best chance of stopping a transfer.
+124,25,multiple_choice,exercise,122,"After freezing your card, what next?",Change passwords|Delete messages|Wait quietly,0,,,"Freeze the card, then change passwords. Acting on both limits further damage."
+125,25,multiple_choice,exercise,122,Why does speed matter most right after a scam?,Stop transfer|Avoid fees|Keep warranty,0,,,A window exists before money fully clears — acting fast is often the only chance to stop it.
 126,26,true_false,preview,127,Reporting a scam can help protect other people too.,,true,,,"Reports build the pattern data that flags numbers, sites, and accounts for everyone else."
-127,26,multiple_choice,main,,"Besides your bank, who should you tell?",Protection agency|No one|Social media,0,,,Reporting a scam helps protect others: a consumer-protection or fraud-reporting agency tracks patterns and can warn or protect others.
-128,26,multiple_choice,exercise,127,You avoided a scam text — worth reporting anyway?,Yes|No harm,0,,,Reporting a near-miss still helps flag the number or site before it reaches someone else.
-129,26,multiple_choice,exercise,127,You feel embarrassed to tell anyone.,Report anyway|Stay silent,0,,,"Embarrassment is common, but silence only helps the scammer reach the next person unwarned."
-130,26,multiple_choice,exercise,127,Why does one report matter beyond your own case?,Builds pattern|Legal requirement|Lowers taxes,0,,,Agencies use reports to spot patterns fast enough to warn or block against the next victim.
+127,26,multiple_choice,main,,"Besides your bank, who should you tell?",Fraud agency|Only friends|The caller,0,,,"Reporting a scam helps protect others. Tell the police and a fraud agency, which can warn people."
+128,26,multiple_choice,exercise,127,You avoided a scam text — worth reporting anyway?,"Yes, report|Only losses",0,,,Reporting a near-miss still helps flag the number or site before it reaches someone else.
+129,26,multiple_choice,exercise,127,You feel embarrassed to tell anyone.,Report anyway|Wait privately,0,,,"Embarrassment is common, but silence only helps the scammer reach the next person unwarned."
+130,26,multiple_choice,exercise,127,Why does one report matter beyond your own case?,Builds pattern|Guarantees refund|Closes account,0,,,Agencies use reports to spot patterns fast enough to warn or block against the next victim.
 131,9,true_false,preview,132,Spoofing fakes who a message appears to be from.,,true,,,Spoofing forges the caller ID or sender address so a call or message looks trustworthy when it isn't.
 132,9,multiple_choice,main,,What does spoofing fake?,Sender identity|Your password|Website speed,0,,,Spoofing forges the caller ID or sender address so the message appears to come from someone you'd trust.
 133,9,select_blank,exercise,132,A spoofed caller ID shows a ___ number.,trusted|disconnected|blocked,0,,,"Scammers copy a number you'd trust, like your bank's, so you pick up."
@@ -140,57 +140,119 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 139,27,match_pairs,exercise,138,Pair every term with its gloss.,Voice cloning↔AI-copied voice|Wire transfer↔Hard-to-reverse transfer|Ponzi scheme↔Pays earlier investors|Pig-butchering scam↔Slow trust-building con,,,,Each term is paired with its plain-language meaning.
 140,27,match_pairs,exercise,138,Which meaning fits each term?,Wire transfer↔Hard-to-reverse transfer|Ponzi scheme↔Pays earlier investors|Pig-butchering scam↔Slow trust-building con|Smishing↔Phishing by text,,,,Each term is paired with its plain-language meaning.
 141,27,match_pairs,exercise,138,Connect the terms to what they mean.,Ponzi scheme↔Pays earlier investors|Pig-butchering scam↔Slow trust-building con|Smishing↔Phishing by text|Quishing↔Phishing by QR,,,,Each term is paired with its plain-language meaning.
-142,1,multiple_choice,exam,,Scams mostly succeed through:,Hacking skills|Psychology|Pure luck,1,,,"Scammers use feelings like fear and trust, not clever code."
-143,1,true_false,exam,,Emotions can override careful thinking.,,true,,,That is why scammers aim at feelings first.
+142,1,multiple_choice,exam,,Scams mostly succeed through:,Hacking skills|Psychology|Weak passwords,1,,,"Scammers use feelings like fear and trust, not clever code."
+143,1,true_false,exam,,"Feeling scared, you should pause first.",,true,,,Pausing gives careful thinking time to catch up with fear.
 144,2,multiple_choice,exam,,Manufactured urgency aims to stop:,Spending money|Clear thinking|Reading email,1,,,"Pressure leaves no time to think, so it is the most reliable scam tell."
-145,2,true_false,exam,,Urgency proves a request is genuine.,,false,,,"Urgency is the number one red flag, not proof."
+145,2,true_false,exam,,"""Act in 5 minutes"" proves the offer is real.",,false,,,"Urgency is the number one red flag, not proof."
 146,3,multiple_choice,exam,,Fake officials work because we tend to:,Argue|Comply|Ignore,1,,,"We are trained to comply with authority, so it lowers our guard."
-147,3,true_false,exam,,A caller using an official title is automatically genuine.,,false,,,Anyone can claim a title; impersonating authority is the tactic.
+147,3,true_false,exam,,"A caller saying ""Inspector"" must be obeyed.",,false,,,Anyone can claim a title; check through a number you find yourself.
 148,4,multiple_choice,exam,,"A 'guaranteed, risk-free' huge return is likely:",Genuine|A scam|Rare,1,,,"No legitimate investment guarantees huge, risk-free returns."
-149,4,true_false,exam,,"Legitimate investments can guarantee huge, risk-free returns.",,false,,,That promise itself is the scam.
+149,4,true_false,exam,,A site promising 5% daily returns is safe.,,false,,,That promise itself is the scam.
 150,5,multiple_choice,exam,,'Tell no one' mainly protects:,Your family|The scammer|Your bank,1,,,"Anyone you tell might spot the scam, so secrecy protects the scammer, not you."
-151,5,true_false,exam,,Telling others about an offer can expose a scam.,,true,,,Other people may spot what you missed.
+151,5,true_false,exam,,Asking a friend about an offer can help.,,true,,,Other people may spot what you missed.
 152,6,multiple_choice,exam,,A 'Dear Customer' greeting suggests:,Phishing|Your bank|A friend,0,,,Real senders who know you rarely open with a generic greeting.
-153,6,true_false,exam,,Real senders often use generic greetings.,,false,,,A generic greeting is a phishing sign.
+153,6,true_false,exam,,"""Dear Customer, log in now"" deserves suspicion.",,true,,,A generic greeting plus a login request fits phishing.
 154,7,multiple_choice,exam,,"To check a sender, read the:",Subject line|Full address|Font,1,,,The full address behind the display name shows who really sent it.
-155,7,true_false,exam,,The display name proves who sent an email.,,false,,,Display names are easy to fake; check the address.
-156,8,multiple_choice,exam,,Hovering over a link shows its:,Real destination|Colour|Price,0,,,You can catch a mismatch before you click.
-157,8,true_false,exam,,You should check a link before clicking.,,true,,,Hover first to see the real destination.
+155,7,true_false,exam,,"An email labelled ""Your Bank"" is from them.",,false,,,Display names are easy to fake; check the address.
+156,8,multiple_choice,exam,,Hovering over a link shows its:,Real destination|Safety rating|Page title,0,,,You can catch a mismatch before you click.
+157,8,true_false,exam,,Hover before clicking a surprise invoice link.,,true,,,Hover first to see where the link really goes.
 158,9,multiple_choice,exam,,Smishing is phishing by:,Voicemail message|Text message|Phone call,1,,,"SMS plus phishing: the same tricks, sent by text."
 159,9,multiple_choice,exam,,Spoofing fakes the:,Password|Sender identity|Website speed,1,,,It forges the sender or caller ID so a message looks trusted.
-160,10,multiple_choice,exam,,Quishing is phishing through:,QR codes|Voicemail|Fax,0,,,Quishing is QR-code phishing.
-161,10,true_false,exam,,Scanning a QR code skips careful reading.,,true,,,A scan bypasses the reading a typed link gets.
-162,11,multiple_choice,exam,,Cloned voices are mainly used to fake:,Weather news|Emergencies|Ads,1,,,"Scammers clone a relative, then claim an emergency needing cash."
-163,11,true_false,exam,,A familiar voice proves it's your relative.,,false,,,AI can clone a voice from public audio.
+160,10,multiple_choice,exam,,Quishing is phishing through:,QR codes|Voice calls|Text messages,0,,,Quishing is QR-code phishing.
+161,10,true_false,exam,,A sticker over a parking code is suspicious.,,true,,,A sticker can hide the real code and send you elsewhere.
+162,11,multiple_choice,exam,,Cloned voices are mainly used to fake:,Sales offers|Emergencies|Surveys,1,,,"Scammers clone a relative, then claim an emergency needing cash."
+163,11,true_false,exam,,Your son's voice asks cash. Send it.,,false,,,AI can clone a voice from public audio.
 164,12,multiple_choice,exam,,What can a voice clone not copy?,Their tone|Safe word|An accent,1,,,A secret only your real family knows cannot be cloned.
-165,12,true_false,exam,,A family safe word is known only to real family.,,true,,,That is what makes it a good check.
+165,12,true_false,exam,,A shared secret phrase can test a caller.,,true,,,"A secret phrase is a useful check, as long as it stays private."
 166,13,multiple_choice,exam,,Caller ID spoofing can display a:,No number|Trusted number|Blocked number,1,,,"A real, trusted number can appear while a scammer calls."
-167,13,true_false,exam,,A call showing your bank's number is your bank.,,false,,,The displayed number can be forged.
+167,13,true_false,exam,,"Your bank's number appears, so share your PIN.",,false,,,The displayed number can be forged.
 168,14,multiple_choice,exam,,A scary virus pop-up wants you to:,Restart device|Call support|Update browser,1,,,Its real goal is getting you to call and give remote access.
-169,14,true_false,exam,,A pop-up's real goal is remote device access.,,true,,,The scary pop-up is the bait.
+169,14,true_false,exam,,A pop-up's phone number is safe to call.,,false,,,Real security warnings do not ask you to phone a number.
 170,15,multiple_choice,exam,,Your bank will never ask for your:,Branch|City|PIN,2,,,"A PIN, password or one-time code is never requested by phone."
-171,15,true_false,exam,,It's fine to read your code to a caller.,,false,,,A one-time code must never be shared; your bank already has your account.
-172,16,multiple_choice,exam,,Scammers prefer instant payments as they are:,Inexpensive|Permanent|Unreliable,1,,,"Once sent, instant transfers are nearly impossible to claw back."
-173,16,true_false,exam,,Card charges are easier to reverse than instant transfers.,,true,,,Instant transfers are far harder to recover.
-174,17,multiple_choice,exam,,Gift cards are demanded because they are:,Easily refunded|Untraceable|Traceable,1,,,Gift cards are untraceable and irreversible.
-175,17,true_false,exam,,A caller demanding gift cards is probably a scammer.,,true,,,That payment method is exactly what scammers demand.
+171,15,true_false,exam,,Reading a texted code to a caller is safe.,,false,,,A one-time code must never be shared; your bank already has your account.
+172,16,multiple_choice,exam,,Scammers prefer instant payments as they are:,Insured|Permanent|Reversible,1,,,"Once sent, instant transfers are nearly impossible to claw back."
+173,16,true_false,exam,,A card payment is easier to dispute than wires.,,true,,,Instant transfers are far harder to recover.
+174,17,multiple_choice,exam,,Gift cards are demanded because they are:,Easily refunded|Untraceable|Traceable,1,,,Gift card money is very hard to trace or reverse.
+175,17,true_false,exam,,"A ""court officer"" wanting gift cards is suspect.",,true,,,That payment method is exactly what scammers demand.
 176,18,multiple_choice,exam,,A Ponzi scheme pays early investors with:,Real profit|Later deposits|Company savings,1,,,Early returns are later victims' deposits.
-177,18,true_false,exam,,Early payouts prove an investment is real.,,false,,,They create a convincing illusion of success.
+177,18,true_false,exam,,A friend's early payout proves a fund works.,,false,,,They create a convincing illusion of success.
 178,19,multiple_choice,exam,,Pig-butchering first builds:,Trust|A website|Debt,0,,,"After trust, the victim is steered to a fake crypto platform."
-179,19,true_false,exam,,The victim is steered to a fake crypto platform.,,true,,,That is the final step of the scam.
+179,19,true_false,exam,,Pig-butchering scams steer victims to fake investments.,,true,,,"After building trust, the scammer pushes a fake investment."
 180,20,multiple_choice,exam,,Romance scammers avoid:,Texting|Video calls|Compliments,1,,,Video or meeting up would expose the fake identity.
-181,20,true_false,exam,,Refusing every video call is a red flag.,,true,,,The scammer cannot show a real face.
+181,20,true_false,exam,,An online partner always dodging video is suspicious.,,true,,,The scammer cannot show a real face.
 182,21,multiple_choice,exam,,A fake job asks you to pay:,Nothing|Upfront fees|Taxes,1,,,"Legitimate employers don't charge for equipment, training or processing."
-183,21,true_false,exam,,Real employers charge new hires processing fees.,,false,,,Being asked to pay is a warning sign.
+183,21,true_false,exam,,A job asking $99 for training is suspect.,,true,,,Being asked to pay is a warning sign.
 184,22,multiple_choice,exam,,"Before donating, you should:",Verify charity|Donate fast|Skip receipt,0,,,A quick search confirms a charity is registered.
-185,22,true_false,exam,,A quick search can confirm a charity is registered.,,true,,,Check before any money changes hands.
-186,23,multiple_choice,exam,,Real agencies write to you by:,Phone threats|Formal mail|Gift cards,1,,,"They use formal mail and courts, not demands for instant payment."
-187,23,true_false,exam,,Real agencies demand instant payment by phone.,,false,,,"They use formal mail and courts, not phone threats."
+185,22,true_false,exam,,Check a charity's registration before donating.,,true,,,Check before any money changes hands.
+186,23,multiple_choice,exam,,A real tax agency will not demand:,Documents|Gift cards|A reply,1,,,Gift cards are never a way to pay a government agency.
+187,23,true_false,exam,,A phone threat of arrest means pay now.,,false,,,"They use formal mail and courts, not phone threats."
 188,24,multiple_choice,exam,,A friend asks for gift cards. You:,Send fast|Verify elsewhere|Reply fast,1,,,Contact the friend another way; the account may be compromised.
-189,24,true_false,exam,,A friend's account asking for gift cards may be hacked.,,true,,,So confirm with them through a different channel.
+189,24,true_false,exam,,A friend's odd money request needs checking.,,true,,,So confirm with them through a different channel.
 190,25,multiple_choice,exam,,"After being scammed, first contact your:",Bank|Neighbour|Employer,0,,,Your bank can often freeze transfers or cards quickly.
-191,25,true_false,exam,,Speed matters when you contact your bank.,,true,,,Fast action gives the best chance to freeze a transfer.
-192,26,multiple_choice,exam,,"Besides your bank, tell a:",Social media|Fraud agency|Random stranger,1,,,Fraud agencies track patterns and can warn others.
-193,26,true_false,exam,,Reporting helps warn and protect others.,,true,,,Agencies use reports to track and stop scams.
+191,25,true_false,exam,,Waiting a week to call your bank helps.,,false,,,Call at once; fast action gives the best chance.
+192,26,multiple_choice,exam,,"Besides your bank, tell a:",Social group|Fraud agency|Credit bureau,1,,,Fraud agencies track patterns and can warn others.
+193,26,true_false,exam,,Reporting a blocked scam text still helps.,,true,,,Agencies use reports to track and stop scams.
 194,27,multiple_choice,exam,,Phishing by QR code is called:,Smishing|Quishing|Spoofing,1,,,Quishing is QR-code phishing.
-195,27,true_false,exam,,Spoofing forges the sender shown to you.,,true,,,It makes a message look like it came from someone trusted.
+195,27,true_false,exam,,A familiar sender name settles who wrote it.,,false,,,Names and addresses can be forged.
+196,9,true_false,preview,197,An unexpected toll text can be smishing.,,true,,,Smishing often claims you owe a small toll or fine.
+197,9,multiple_choice,main,,A text says you owe a toll.,Check yourself|Tap link|Reply STOP,0,,,A toll text can be smishing. Do not tap; check with the toll company on its own site.
+198,9,multiple_choice,exercise,197,"""Unpaid toll! Pay today: link.""",Scam|Legit,0,,,Pressure plus a link in an unexpected text is the smishing pattern.
+199,9,multiple_choice,exercise,197,US or UK: forward a toll text where?,7726|999|411,0,,,Forward the scam text to 7726 so your mobile provider can act on the sender.
+200,9,multiple_choice,exam,,A text demands a traffic fine. You:,Pay it|Check independently|Reply asking,1,,,Use a website or number you find yourself.
+201,9,true_false,exam,,A real-looking toll text link is safe.,,false,,,Links in unexpected texts can lead to copy pages.
+202,4,true_false,preview,203,A huge discount can mean a fake shop.,,true,,,Fake online stores use bargain prices as bait.
+203,4,multiple_choice,main,,A new shop sells phones very cheap.,Research it|Buy quickly|Trust photos,0,,,"A huge discount can mean a fake shop. Search its name with ""scam"" before paying."
+204,4,multiple_choice,exercise,203,Safest way to pay an unknown shop?,Credit card|Gift card|Bank transfer,0,,,A credit card lets you dispute a charge if nothing arrives.
+205,4,multiple_choice,exercise,203,"""90% off, pay only by gift card.""",Scam|Legit,0,,,A fake shop asks for money you cannot get back.
+206,4,multiple_choice,exam,,A shop shows glowing reviews only. You:,Trust them|Search elsewhere|Buy more,1,,,Reviews on the shop itself can be invented.
+207,4,true_false,exam,,A padlock in the address proves honesty.,,false,,,Scam sites can use the padlock too.
+208,11,true_false,preview,209,A deepfake can fake a live face.,,true,,,AI can now fake video as well as voice.
+209,11,multiple_choice,main,,What is a deepfake?,AI-faked media|Old photo|Screen recording,0,,,"A deepfake can fake a live face or voice using AI, so seeing is no longer proof."
+210,11,multiple_choice,exercise,209,"Your ""boss"" on video wants money moved.",Verify separately|Pay now,0,,,A deepfake can copy a boss. Confirm through a number you already trust.
+211,11,multiple_choice,exercise,209,A celebrity video promotes guaranteed investment profits.,Likely deepfake|Real offer,0,,,Scammers use a deepfake of a famous person to sell fake investments.
+212,11,multiple_choice,exam,,A video call asks urgent cash. You:,Send cash|Call back|Ask price,1,,,Hang up and use a number you already know.
+213,11,true_false,exam,,Seeing a face moving proves identity.,,false,,,Live video can be faked.
+214,14,true_false,preview,215,A fake CAPTCHA can install malware.,,true,,,"Some pages fake the ""are you human"" check."
+215,14,multiple_choice,main,,A CAPTCHA asks you to run commands.,"Close page|Follow steps|Restart, retry",0,,,A fake CAPTCHA can install malware. A real CAPTCHA never asks you to run commands.
+216,14,multiple_choice,exercise,215,"""CAPTCHA: press Windows+R, then Ctrl+V.""",Scam|Legit,0,,,Those keys paste and run hidden malware. That is no CAPTCHA.
+217,14,multiple_choice,exercise,215,You ran a fake CAPTCHA command. First?,Go offline|Reload page|Wait,0,,,"Disconnect, run a security scan, then change passwords from another device."
+218,14,multiple_choice,exam,,A page says paste text to verify. You:,Paste it|Leave it|Retype it,1,,,Running pasted text can install malware.
+219,14,true_false,exam,,A real CAPTCHA asks you to open Run.,,false,,,Real checks never ask you to run a command.
+220,15,true_false,preview,221,No bank moves money to a safe account.,,true,,,"""Protect your money by moving it"" is a scam line."
+221,15,multiple_choice,main,,"""Move savings to a safe account.""",Hang up|Move half|Move all,0,,,No bank moves money to a safe account. Your money is safest where it is.
+222,15,multiple_choice,exercise,221,A courier comes to collect your 'safe' cash.,Refuse|Hand over,0,,,Police and banks do not send a courier for your cash. A safe account story is behind it.
+223,15,multiple_choice,exercise,221,"""Officer"" says: buy gold for safety.",Scam|Legit,0,,,"Buying gold and handing it over is a known scam, like a safe account."
+224,15,multiple_choice,exam,,"A ""fraud team"" wants your savings moved. You:",Move them|Call bank|Send half,1,,,Call the number on your card.
+225,15,true_false,exam,,Real agents collect gold from your door.,,false,,,No agency asks for gold or cash.
+226,17,true_false,preview,227,No agency takes payment at a crypto kiosk.,,true,,,Scammers send victims to crypto machines.
+227,17,multiple_choice,main,,A caller sends you to a crypto kiosk.,Refuse|Deposit cash|Scan code,0,,,No agency takes payment at a crypto kiosk. Crypto sent from the machine is very hard to recover.
+228,17,multiple_choice,exercise,227,"""Pay your fine at a Bitcoin machine.""",Scam|Legit,0,,,A crypto kiosk is never how you pay a fine.
+229,17,multiple_choice,exercise,227,A stranger texts you a kiosk QR code.,Ignore it|Scan it,0,,,Scanning their code can send your crypto straight to the scammer.
+230,17,multiple_choice,exam,,"""Protect savings"" at a crypto machine means:",A scam|Bank policy|Insurance,0,,,No honest party asks this.
+231,17,true_false,exam,,Crypto sent to scammers is easily returned.,,false,,,It is very hard to get back.
+232,21,true_false,preview,233,"Paid ""like and rate"" tasks can be scams.",,true,,,A task scam looks like easy online work.
+233,21,multiple_choice,main,,A task app wants a deposit first.,Stop now|Pay small|Borrow it,0,,,"Paid ""like and rate"" tasks can be scams. A task scam shows fake earnings, then asks you to deposit money."
+234,21,multiple_choice,exercise,233,"""Earn daily rating apps,"" says a text.",Task scam|Real job,0,,,Real employers do not recruit by surprise text for rating work.
+235,21,multiple_choice,exercise,233,Your task earnings are locked until you pay.,Refuse|Pay once,0,,,The task earnings are fake. Paying more only loses more.
+236,21,multiple_choice,exam,,A task site paid you $5 once. Now:,Trust it|Stay wary|Deposit more,1,,,A small payout can be bait.
+237,21,true_false,exam,,Real jobs ask you to deposit crypto.,,false,,,Never pay to get paid.
+238,24,true_false,preview,239,Sextortion threatens to share private images.,,true,,,Criminals demand money to keep images private.
+239,24,multiple_choice,main,,Someone threatens to share your intimate photo.,Report it|Pay once|Bargain,0,,,Sextortion threatens to share private images. Paying often brings more demands.
+240,24,multiple_choice,exercise,239,Sextortion: keep the messages or delete them?,Keep them|Delete all,0,,,Block the person but keep the messages as evidence for the police.
+241,24,multiple_choice,exercise,239,Who should a sextorted child tell?,Trusted adult|Nobody,0,,,A trusted adult can help report it. The child is not to blame.
+242,24,multiple_choice,exam,,A new online friend demands money over photos. You:,"Pay quickly|Block, report|Send more",1,,,Keep evidence and report it.
+243,24,true_false,exam,,Paying a sextortion demand reliably ends it.,,false,,,Demands often continue.
+244,25,true_false,preview,245,A recovery scam targets people already scammed.,,true,,,Losing money once can put you on a scammer's list.
+245,25,multiple_choice,main,,Someone offers to recover your lost money.,Refuse|Pay fee|Share login,0,,,A recovery scam targets people already scammed. An upfront fee to recover money is the warning sign.
+246,25,multiple_choice,exercise,245,"""Agent"" messages you: pay to recover.",Scam|Legit,0,,,The US online crime centre never asks payment to recover money. This is a recovery scam.
+247,25,multiple_choice,exercise,245,"A ""recovery lawyer"" contacts you first. You:",Walk away|Send ID,0,,,"A recovery scam starts with their contact. Real firm names get copied, so share nothing."
+248,25,multiple_choice,exam,,"After losing money, a helper wants a fee. It's:",A scam|A tax|Normal,0,,,Upfront recovery fees are a scam sign.
+249,25,true_false,exam,,Past victims can be targeted again.,,true,,,Scammers trade lists of victims.
+250,26,true_false,preview,251,Police and fraud agencies take scam reports.,,true,,,Each country has official places to report.
+251,26,multiple_choice,main,,Where do you report a scam?,Fraud agency|Only friends|The scammer,0,,,Police and fraud agencies take scam reports. Tell your bank first if money moved.
+252,26,multiple_choice,exercise,251,Reporting fraud in the US?,ReportFraud.ftc.gov|A forum,0,,,"Report to the FTC at ReportFraud.ftc.gov, and online crime to ic3.gov."
+253,26,multiple_choice,exercise,251,England: who takes fraud reports?,Report Fraud|Post office,0,,,Report Fraud: 0300 123 2040. It covers Wales and Northern Ireland too; in Scotland call 101.
+254,26,multiple_choice,exercise,251,Canada's fraud reporting centre?,Anti-Fraud Centre|Tax office,0,,,"Call the Canadian Anti-Fraud Centre on 1-888-495-8501, and tell local police."
+255,26,multiple_choice,exercise,251,Australians report scams to which service?,Scamwatch|Weather bureau,0,,,Report to Scamwatch at scamwatch.gov.au.
+256,26,multiple_choice,exam,,Money just left your account. Call first:,Your bank|A friend|A newspaper,0,,,The bank may stop it; then report.
+257,26,true_false,exam,,Reporting to police can help others.,,true,,,Reports show patterns.
