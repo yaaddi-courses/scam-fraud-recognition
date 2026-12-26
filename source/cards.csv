@@ -67,7 +67,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 66,14,true_false,preview,67,"A pop-up saying 'call now, virus detected' can be fake.",,true,,,Real operating systems don't demand you call a number from a browser pop-up.
 67,14,multiple_choice,main,,A scary virus pop-up usually wants you to:,Call number|Restart device|Update browser,0,,,"The pop-up's real goal is getting you to call, then grant remote access to your device."
 68,14,multiple_choice,exercise,67,"Pop-up: ""Virus found! Call this number now.""",Scam|Legit,0,,,"A browser pop-up demanding a phone call is a scripted scam, not a real system alert."
-69,14,multiple_choice,exercise,67,Your own antivirus shows a scan result.,Legit|Scam,0,,,Real security software reports findings inside itself — it never insists you phone a number.
+69,14,multiple_choice,exercise,67,Your own antivirus shows a virus scan result.,Legit|Scam,0,,,Real security software reports findings inside itself — it never insists you phone a number.
 70,14,multiple_choice,exercise,67,Why do tech-support scammers want remote access?,Steal data|Test speed|Install updates,0,,,"Remote access lets them dig through files, install malware, or move money directly."
 71,15,true_false,preview,72,Your bank will never ask for your password.,,true,,,"Real banks never need your password, PIN, or full card number spoken over a call."
 72,15,multiple_choice,main,,Which would your bank never ask by phone?,Your PIN|Your city|Your branch,0,,,"A PIN, password, or one-time code should never be requested — banks already have your account."
@@ -239,7 +239,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 238,24,true_false,preview,239,Sextortion threatens to share private images.,,true,,,Criminals demand money to keep images private.
 239,24,multiple_choice,main,,Someone threatens to share your intimate photo.,Report it|Pay once|Bargain,0,,,Sextortion threatens to share private images. Paying often brings more demands.
 240,24,multiple_choice,exercise,239,Sextortion: keep the messages or delete them?,Keep them|Delete all,0,,,Block the person but keep the messages as evidence for the police.
-241,24,multiple_choice,exercise,239,Who should a sextorted child tell?,Trusted adult|Nobody,0,,,A trusted adult can help report it. The child is not to blame.
+241,24,multiple_choice,exercise,239,"In sextortion, who should a child tell?",Trusted adult|Nobody,0,,,A trusted adult can help report it. The child is not to blame.
 242,24,multiple_choice,exam,,A new online friend demands money over photos. You:,"Pay quickly|Block, report|Send more",1,,,Keep evidence and report it.
 243,24,true_false,exam,,Paying a sextortion demand reliably ends it.,,false,,,Demands often continue.
 244,25,true_false,preview,245,A recovery scam targets people already scammed.,,true,,,Losing money once can put you on a scammer's list.

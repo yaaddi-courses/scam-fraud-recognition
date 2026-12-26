@@ -4,7 +4,7 @@
   "description": "Spot phishing, fake calls, AI voice cloning, and financial scams before they cost you money — the red flags that actually work, memorized for life.",
   "image": "cover.png",
   "file": "scam-fraud-recognition.zip",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "tags": [
     "scam-awareness",
     "fraud-prevention",
@@ -47,6 +47,11 @@
       "version": "1.2.0",
       "date": "2026-12-25",
       "notes": "Fixed advice that marked risky situations as safe, and added packs on recovery scams and other newer scams."
+    },
+    {
+      "version": "1.2.1",
+      "date": "2026-12-26",
+      "notes": "Clarified wording on antivirus and sextortion practice cards."
     }
   ],
   "toc": [
