@@ -3,3 +3,6 @@ __pycache__/
 
 # local grammar-checker cache, never published
 .internal/
+
+# owner's private notes on this course, never published
+OWNER_NOTES.md
